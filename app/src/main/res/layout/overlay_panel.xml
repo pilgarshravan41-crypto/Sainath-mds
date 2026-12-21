@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/panel_bg"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/app_name"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <ImageView
+            android:id="@+id/btnClose"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:padding="6dp"
+            android:src="@drawable/ic_s"
+            android:background="@drawable/bubble_bg"
+            android:contentDescription="@string/close"/>
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp"
+        android:layout_marginTop="8dp" android:layout_marginBottom="8dp"
+        android:background="#33FFFFFF"/>
+
+    <LinearLayout style="@style/SwitchRow">
+        <TextView style="@style/RowLabel" android:text="@string/aimbot"/>
+        <androidx.appcompat.widget.SwitchCompat android:id="@+id/swAimbot"
+            style="@style/RowSwitch"/>
+    </LinearLayout>
+
+    <LinearLayout style="@style/SwitchRow">
+        <TextView style="@style/RowLabel" android:text="@string/esp"/>
+        <androidx.appcompat.widget.SwitchCompat android:id="@+id/swEsp"
+            style="@style/RowSwitch"/>
+    </LinearLayout>
+
+    <LinearLayout style="@style/SwitchRow">
+        <TextView style="@style/RowLabel" android:text="@string/aimkill"/>
+        <androidx.appcompat.widget.SwitchCompat android:id="@+id/swAimkill"
+            style="@style/RowSwitch"/>
+    </LinearLayout>
+
+    <LinearLayout style="@style/SwitchRow">
+        <TextView style="@style/RowLabel" android:text="@string/wallhack"/>
+        <androidx.appcompat.widget.SwitchCompat android:id="@+id/swWallhack"
+            style="@style/RowSwitch"/>
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp"
+        android:layout_marginTop="6dp" android:layout_marginBottom="6dp"
+        android:background="#33FFFFFF"/>
+
+    <LinearLayout style="@style/SwitchRow">
+        <TextView style="@style/RowLabel" android:text="@string/fly_height"/>
+        <TextView android:id="@+id/valFlyHeight" style="@style/RowValue"/>
+    </LinearLayout>
+    <SeekBar android:id="@+id/barFlyHeight"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <LinearLayout style="@style/SwitchRow">
+        <TextView style="@style/RowLabel" android:text="@string/fly_speed"/>
+        <TextView android:id="@+id/valFlySpeed" style="@style/RowValue"/>
+    </LinearLayout>
+    <SeekBar android:id="@+id/barFlySpeed"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>
