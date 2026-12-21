@@ -1,0 +1,14 @@
+<resources>
+    <item name="barFlyHeight" type="id"/>
+    <item name="barFlySpeed" type="id"/>
+    <item name="btnClose" type="id"/>
+    <item name="btnStart" type="id"/>
+    <item name="btnStop" type="id"/>
+    <item name="status" type="id"/>
+    <item name="swAimbot" type="id"/>
+    <item name="swAimkill" type="id"/>
+    <item name="swEsp" type="id"/>
+    <item name="swWallhack" type="id"/>
+    <item name="valFlyHeight" type="id"/>
+    <item name="valFlySpeed" type="id"/>
+</resources>

@@ -1,4 +1,3 @@
-<resources>
     <string name="aimbot">aimbot</string>
     <string name="aimkill">aimkill</string>
     <string name="app_name">app_name</string>
@@ -7,8 +6,14 @@
     <string name="esp">esp</string>
     <string name="fly_height">fly_height</string>
     <string name="fly_speed">fly_speed</string>
+    <string name="need_overlay">need_overlay</string>
+    <string name="need_storage">need_storage</string>
     <string name="start">start</string>
+    <string name="started">started</string>
+    <string name="status">status</string>
     <string name="stop">stop</string>
+    <string name="stopped">stopped</string>
     <string name="subtitle">subtitle</string>
     <string name="wallhack">wallhack</string>
 </resources>
+<resources>
