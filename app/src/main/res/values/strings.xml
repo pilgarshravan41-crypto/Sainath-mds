@@ -14,6 +14,6 @@
     <string name="status">Overlay: %1$s | Storage: %2$s | File: %3$s</string>
     <string name="stop">stop</string>
     <string name="stopped">stopped</string>
-    <string name="subtitle">subtitle</string>
+    <string name="subtitle">FF MAX Non-Root Floating Panel</string>
     <string name="wallhack">wallhack</string>
 </resources>
