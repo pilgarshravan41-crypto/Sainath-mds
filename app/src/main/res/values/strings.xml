@@ -11,7 +11,7 @@
     <string name="need_storage">need_storage</string>
     <string name="start">start</string>
     <string name="started">started</string>
-    <string name="status">status</string>
+    <string name="status">Overlay: %1$s | Storage: %2$s | File: %3$s</string>
     <string name="stop">stop</string>
     <string name="stopped">stopped</string>
     <string name="subtitle">subtitle</string>
