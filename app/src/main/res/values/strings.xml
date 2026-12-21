@@ -1,3 +1,4 @@
+<resources>
     <string name="aimbot">aimbot</string>
     <string name="aimkill">aimkill</string>
     <string name="app_name">app_name</string>
@@ -16,4 +17,3 @@
     <string name="subtitle">subtitle</string>
     <string name="wallhack">wallhack</string>
 </resources>
-<resources>
