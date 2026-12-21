@@ -30,14 +30,14 @@ class OverlayService : Service() {
     override fun onCreate() {
         super.onCreate()
         wm = getSystemService(Context.WINDOW_SERVICE) as WindowManager
-        notify()
+        sendNotif()
         addBubble()
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int) = START_STICKY
     override fun onBind(intent: Intent?): IBinder? = null
 
-    private fun notify() {
+    private fun sendNotif() {
         val ch = "sainath"
         getSystemService(NotificationManager::class.java)
             .createNotificationChannel(NotificationChannel(ch, "Sainath Mod",
